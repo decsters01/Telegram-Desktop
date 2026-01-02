@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output folders (Ignore generated image folders if you want to keep the repo clean)
+# Assuming folders created match PDF names, it's hard to ignore them all generically without a pattern
+# But we can ignore common image formats if they are loose
+*.jpg
+*.jpeg
+*.png
+
+# Virtual Environment
+venv/
+env/
